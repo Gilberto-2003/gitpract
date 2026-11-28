@@ -1,0 +1,1 @@
+print("Esta nueva funcionalidad le permite al usuario registrarse con comerciante")
